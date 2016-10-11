@@ -5,4 +5,4 @@ This weekend I went to bitforms gallery featuring Casey Reas’ There’s No Dis
 ![](http://sites.bxmc.poly.edu/~christychan/IMG_6502.JPG)
 ![](http://sites.bxmc.poly.edu/~christychan/IMG_6502.JPG)
 ![](http://sites.bxmc.poly.edu/~christychan/IMG_6503.JPG)
-http://sites.bxmc.poly.edu/~christychan/IMG_6507.JPG
+![](http://sites.bxmc.poly.edu/~christychan/IMG_6507.JPG)
