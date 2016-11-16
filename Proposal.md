@@ -21,7 +21,7 @@ I need to research on when a participant goes around the carnival is that it gli
 I hope that the participants just feels like they are in a carnival and actually feel motivated to earn tickets to get a specific prize.
 
 ##Calendar of Tasks##
-* November 17-21: revised proposal, research games I want to implement, code a general sketch of each carnival game with each state
+* November 17-21: revised proposal, research games I want to implement and moving around a scene instead of adding another state, code a general sketch of each carnival game with each state
 * November 22: Project Demo 1
 * November 27-30: code half the games
 * December 1: Project Demo 2
