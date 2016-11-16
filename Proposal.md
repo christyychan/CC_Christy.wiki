@@ -30,4 +30,4 @@ I hope that the participants just feels like they are in a carnival and actually
 * December 7-14: tally up points and raffle tickets
 * December 15: Final Project Previews
 * December 16-19: raffle prizes and background/additional details
-* December 20: Final Projects Exhibition
+* December 20: Final Projects Exhibition and Final Project Documentation
