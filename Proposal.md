@@ -21,8 +21,13 @@ I need to research on when a participant goes around the carnival is that it gli
 I hope that the participants just feels like they are in a carnival and actually feel motivated to earn tickets to get a specific prize.
 
 ##Calendar of Tasks##
-* November 17-22: get proposal review and alter it based on feedback, research games I want to implement, and think/write how I want to code it
-* November 27-30: have a general sketch of each carnival game with each state
-* December 1-4: tally up points and raffle tickets with each state
-* December 5-15: code the games
-* December 16-18: raffle prizes and background/additional details
+* November 17-21: revised proposal, research games I want to implement, code a general sketch of each carnival game with each state
+* November 22: Project Demo 1
+* November 27-30: code half the games
+* December 1: Project Demo 2
+* December 2-5: code other half of the games
+* December 6: Project Demo 3
+* December 7-14: tally up points and raffle tickets
+* December 15: Final Project Previews
+* December 16-19: raffle prizes and background/additional details
+* December 20: Final Projects Exhibition
