@@ -14,4 +14,8 @@
 - https://github.com/christyychan/CC_Christy/tree/master/Final_Project
 
 ## Image Documentation
-
+![](http://sites.bxmc.poly.edu/~christychan/Setting.png)
+![](http://sites.bxmc.poly.edu/~christychan/High%20Striker.png)
+![](http://sites.bxmc.poly.edu/~christychan/Bottle.png)
+![](http://sites.bxmc.poly.edu/~christychan/Duck.png)
+![](http://sites.bxmc.poly.edu/~christychan/Prize.png)
